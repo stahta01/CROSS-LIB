@@ -1,7 +1,6 @@
 # THE GAMES
 
 ## MINISNAKE
-![C64](/docs/snapshots/Gomoku_gameplay_C64.jpg)
 
 CONTROLS: either the joystick or J (move left),  L(move right), SPACE (start)
 
