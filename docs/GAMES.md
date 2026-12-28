@@ -1,5 +1,6 @@
 # THE GAMES
 
+-------------------------------------------
 ## MINISNAKE
 
 CONTROLS: either the joystick or J (move left),  L(move right), SPACE (start)
@@ -7,6 +8,7 @@ CONTROLS: either the joystick or J (move left),  L(move right), SPACE (start)
 1. Commodore 64: 
 https://nippur72.github.io/c64-emu/?joy=3&load=http://github.com/Fabrizio-Caruso/CROSS-LIB/releases/download/minisnake/Xminisnake_c64.prg
 
+-------------------------------------------
 ## DRAGONMASTER
 ![C64](/docs/snapshots/Dragonmaster_gameplay_C64.jpg)
 ![C64](/docs/snapshots/Dragonmaster_title_C64.jpg)
